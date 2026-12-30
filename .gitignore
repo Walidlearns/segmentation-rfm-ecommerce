@@ -1,0 +1,7 @@
+# Fichier source trop lourd et bases locales
+data/online_retail_II.csv
+*.duckdb
+*.duckdb.wal
+
+# Fichiers temporaires
+~$*
